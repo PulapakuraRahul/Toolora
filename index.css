@@ -1,0 +1,16 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-50 text-navy antialiased dark:bg-[#0b1020] dark:text-slate-100}
+:focus-visible{outline:2px solid #2f5bff;outline-offset:2px}
+@layer components{
+.card{@apply rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-white/10 dark:bg-[#121935]}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50}
+.btn-primary{@apply btn bg-gradient-to-r from-brand to-violet text-white hover:opacity-90}
+.btn-ghost{@apply btn border border-slate-200 bg-white hover:bg-slate-100 dark:border-white/10 dark:bg-transparent dark:hover:bg-white/5}
+.input{@apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm dark:border-white/10 dark:bg-[#0b1020]}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.page-in{animation:pin .25s ease-out}@keyframes pin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.btn:active{transform:scale(.97)}
+.hero-bg{background:radial-gradient(60% 60% at 80% 0%,rgba(124,77,255,.16),transparent),radial-gradient(50% 50% at 10% 10%,rgba(47,91,255,.12),transparent)}
+h1:focus{outline:none}
